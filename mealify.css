@@ -1,0 +1,681 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+::selection{
+    color: white;
+    background-color: #DD5959;
+}
+body{
+    font-family: "Lato", sans-serif;
+
+}
+:root ,body{
+    scroll-behavior: smooth;
+}
+/* ==================================section1================================== */
+.section1-mather{
+    width: 100%;
+    background-color: #EEEEEE;
+    height: 200vh;
+    /* height: 100vh; */
+}
+.section1{
+    width: 90%;
+    height: 200vh;
+    /* height: 100vh; */
+    margin: auto;
+    background-color: #EEEEEE;
+}
+
+/* ===================================end section1 basic============================== */
+
+.navber{
+    width: 100%;
+    background-color: #FFFFFF;
+    padding: 20px 0px;
+    position:fixed;
+    z-index: 99999;
+    display: flex;
+    justify-content: space-around;
+}
+.left-nav a{
+    color: black;
+    font-size: 35px;
+    text-decoration-line: none;
+}
+.right-nav ul{
+    display: flex;
+    justify-content: center;
+}
+.right-nav li{
+    list-style: none;
+    overflow: hidden;
+}
+.right-nav a{
+    padding: 0px 15px;
+    color: gray;
+    font-size: 20px;
+    text-decoration-line: none;  
+}
+.right-nav{
+    position: relative;
+    display: none;
+    /* display: none; delete */
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+}
+.moon-icon{
+    font-size:x-large;
+    align-self: center;
+}
+.bar-icon{
+    font-size: x-large;
+    align-self: center;
+    margin-left: 15px;
+    /* display: none; */
+}
+.red-line1{
+    width: 60px;
+    height: 5px;
+    background-color: #E61414;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.red-line2{
+    width: 60px;
+    height: 5px;
+    background-color: #E61414;
+    margin-left: 10px;
+    margin-right: 10px;
+    position: relative;
+    left:-100px;
+    transition:all 0.7s;
+}
+.right-nav li:hover .red-line2{
+    left: 0px;
+}
+
+.red-line3{
+    width: 70px;
+    height: 5px;
+    background-color: #E61414;
+    margin-left: 10px;
+    margin-right: 10px;
+    position: relative;
+    left:-100px;
+    transition:all 0.7s;
+}
+.right-nav li:hover .red-line3{
+    left: 0px;
+}
+.right-nav a:hover{
+    color: black;
+}
+
+.right-nav .red-home{
+    color: black;
+
+}
+.left-nav span{
+    color: #CE1212;
+}
+
+/* =====================================end section1 basic nav=========================== */
+
+.content{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    align-items: center;
+}
+/* .but{
+    display: flex;
+    justify-content:start;
+    have problem here
+} */
+.content-text , .content-img{
+    /* width: 50%; */
+    width: 100%;
+    text-align: center;
+}
+.content-img img{
+    width: 100%;
+    margin-top:150px ;
+    /* margin-left: 100px; */
+}
+.content-img img:hover {
+    animation-name: shake;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+    /* animation: snake 0.5s infinite;  */
+    /* animation-delay: 1s; */
+    /* animation-timing-function:ease-in-out ; */
+    /* animation-direction: alternate; */
+  }
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    10% { transform: translate(-1px, -2px) rotate(-1deg); }
+    20% { transform: translate(-3px, 0px) rotate(1deg); }
+    30% { transform: translate(3px, 2px) rotate(0deg); }
+    40% { transform: translate(1px, -1px) rotate(1deg); }
+    50% { transform: translate(-1px, 2px) rotate(-1deg); }
+    60% { transform: translate(-3px, 1px) rotate(0deg); }
+    70% { transform: translate(3px, 1px) rotate(-1deg); }
+    80% { transform: translate(-1px, -1px) rotate(1deg); }
+    90% { transform: translate(1px, 2px) rotate(0deg); }
+    100% { transform: translate(1px, -2px) rotate(-1deg); }
+  }
+.content-text {
+    /* padding-top: 170px; */
+}
+.content-text h2{
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Caveat", cursive;
+    padding: 8px;
+}
+.content-text h3{
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Caveat", cursive;
+    padding: 8px;
+}
+.content-text p{
+    font-size: 18px;
+    color: gray;
+    padding: 20px;
+}
+.content-text .but2 .icon-but2{
+    width: 40px;
+    height: 40px;
+    background-color: #FFFFFF;
+    border: 10px #CE1212 solid;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content-text .but1{
+    background-color: #CE1212;
+    color: white;
+    font-size: 17px;
+    padding: 11px;
+    border-color: transparent;
+    /* border-top-left-radius: 0vh; */
+    border-top-left-radius: 100vh;
+    border-top-right-radius: 100vh;
+    border-bottom-left-radius: 100vh;
+    border-bottom-right-radius: 100vh;
+}
+.content-text .but2{
+    background-color: transparent;
+    border-color: transparent;
+    font-size: 18px;
+}
+.but2 .icon-text{
+    position: relative;
+    left: 70px;
+    bottom:40px;
+}
+.but2:hover{
+    color: #CE1212;
+}
+.but1:hover{
+   background-color: #E61414;
+}
+
+/* ============================================end section 1 all========================================== */
+
+
+.section2{
+    width: 100%;
+    text-align: center;
+    padding: 60px 0px;
+
+}
+.section2-text h2{
+    font-size: 24px;
+}
+.section2-text h3{
+    font-size: 60px;
+    font-family: "Caveat", cursive;
+
+}
+
+.section2-text span{
+    color:#CE1212;
+
+}
+/* ==============================================end basic2=================================== */
+.section2-content{
+    width: 90%;
+    padding: 40px 0px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.chef-inr{
+    width: 100%;
+    /* width: 50%; */
+    transition-property: all;
+    transition-duration: 0.5s;
+
+}
+.section2-content .chefs{
+    box-sizing: border-box;
+    padding: 15px;
+}
+.chef-inr:hover{
+    padding:15px;
+    
+
+}
+.section2-content .chefs img{
+    width: 100%;
+    border-radius: 3%;
+}
+
+
+
+/* ==========================================end section2=============== */
+
+.section3{
+    width: 100%;
+    background-color: #EEEEEE;
+    padding: 70px 0px;
+}
+.section3-child{
+    width: 90%;
+    margin: auto;
+}
+.section3-text h2{
+    font-size: 24px;
+    text-align: center;
+}
+.section3-text h3{
+    font-size: 60px;
+    text-align: center;
+    font-family: "Caveat", cursive;
+    padding-bottom: 20px;
+    
+}
+.section3-text span{
+    color:#CE1212;
+
+}
+/* =============================================end basic3=========================== */
+.section3-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+.section3-content img{
+    width: 100%;
+   box-sizing: border-box;
+}
+.photo1-1{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.photo1-2{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+}
+.photo2-1{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 15px;
+}.photo2-2{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+}.photo3-1{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 15px;
+}.photo3-2{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 15px;
+}.photo3-3{
+    position: relative;
+    top: 0%;
+    overflow: hidden;
+    text-align: center;
+}
+
+.section3-content .photo-layer{
+    width: 100%;
+    height: 100%;
+    background-color: #6867677e;
+    position: absolute;
+    top:100%;
+    transition-property: all;
+    transition-duration: 0.5s;
+}
+.photo-layer p{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50% ,-50%);
+}
+.photo-layer h2{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
+
+.photo1-1:hover .photo-layer{
+    top:0%;
+}
+.photo1-2:hover .photo-layer{
+    top:0%;
+}
+.photo2-1:hover .photo-layer{
+    top:0%;
+}
+.photo2-2:hover .photo-layer{
+    top:0%;
+}
+.photo3-1:hover .photo-layer{
+    top:0%;
+}
+.photo3-2:hover .photo-layer{
+    top:0%;
+}
+.photo3-3:hover .photo-layer{
+    top:0%;
+}
+
+
+
+
+/* ======================================end section3======================================= */
+
+.section4{
+    width: 100%;
+    padding: 100px 0px;
+    position: relative;
+    z-index: -1;
+}
+.section4-text{
+    width: 85%;
+    margin: auto;
+    text-align: center;
+
+}
+.section4-text h2{
+    font-size: 24px;
+}
+.section4-text h3{
+    font-size: 40px;
+    font-family: "Caveat", cursive;
+    padding-bottom: 30px;
+    
+}
+.section4-text span{
+    color:#CE1212;
+
+}
+
+/* =============================================end part 1====================================== */
+.section4-content{
+    width: 86%;
+    margin: auto;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.part1{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.part{
+    width: 100%;
+    /* width: 50%; */
+    background-color: #F5F5F5;
+    box-sizing: border-box;
+    padding: 25px 15px;
+    border: #FFFFFF solid 10px ;
+    position: relative;
+}
+.part1 .part span{ 
+    font-size: 20px;
+    font-weight:900;
+    color: black;
+}
+.icons{
+    background-color: #CE1212;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+
+}
+.icons i{
+    color: #FFFFFF;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 15px;
+}
+.part h3{
+    position: absolute;
+    left: 100px;
+    bottom: 55px;
+    color: gray;
+    font-size:18px;
+}
+.part h4{
+    position: absolute;
+    left: 100px;
+    bottom: 30px;
+    color: gray;
+    font-size:13px;
+}
+
+/* ====================================================end part 2=============================================== */
+.form1{
+    width: 85%;
+    margin: auto;
+    background-color: #EEEEEE;
+    padding: 50px 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.chefs-form .block {
+    width: 85%;
+}
+
+.chefs-form .inline {
+    width: 85%;
+}
+
+.block,
+.inline {
+    padding: 10px 10px;
+    margin: 20px 10px;
+    padding: 15px;
+}
+.chefs-form button{
+    color: white;
+    background-color: #CE1212;
+    border-color: transparent;
+    border-radius: 100vh;
+    padding:  10px 20px;
+    font-size: larger;
+}
+
+/* ========================================end all section4======================================= */
+.section5{
+    width: 100%;
+    background-color: black;
+    color: #FFFFFF;
+}
+.footer{
+    width: 85%;
+    background-color: black;
+    margin: auto;
+    padding: 50px 0px;
+    font-family: "Lato", sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.footer-1, .footer-3{
+    /* width: 25%; */
+    width: 100%;
+}
+.footer-2{
+    /* width: 50%; */
+    width: 100%;
+}
+
+/* ======================================end basic all section5=================================== */
+.footer-1 img{
+    width: 40px;
+}
+.footer-1 span{
+    color: #CE1212;
+}
+.footer-1{
+    position: relative;
+}
+.footer-1 h2{
+    position: absolute;
+    left: 50px;
+    top: 3px;
+    font-size: 35px;
+}
+.footer-1 p{
+    width: 90%;
+    padding: 20px 0px;
+
+}
+.footer-1 h3{
+    text-align: center;
+    padding: 5px 0px 10px 0px;
+    border-bottom: gray solid 3px;
+    /* width: 90%; */
+    width: 100%;
+    font-size: 24px;
+}
+.footer-1 .footer-icons{
+    padding: 20px 35px;
+    font-size: 35px;
+    width: 100%;
+    float: left;
+    margin: auto;
+}
+.footer-icons .fa-brands{
+    /* padding: 20px 10px; */
+    padding: 20px 30px;
+    margin: auto;
+}
+/* =============================================end footer1============================================== */
+
+
+.footer-2 h2{
+    font-size: 24px;
+}
+.footer-2 p{
+    padding: 5px 25px 5px 0px;
+}
+.subscribe input{
+    /* width: 70%; */
+    width: 95%;
+    margin: 10px 0px;
+    padding: 10px;
+    font-size: medium;
+}
+.subscribe button{
+    /* width: 20%; */
+    width: 100%;
+    padding: 11px;
+    border-color: transparent;
+    background-color: #CE1212;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+.subscribe button i{
+    font-size: medium;
+    padding: 0px 5px;
+}
+.Quick-Links h2{
+    font-size: 20px;
+    padding:10px 0px ;
+}
+.links li{
+    list-style: none;
+    font-size: 24px;
+    transition-property: all;
+    transition-duration: 0.5s;
+}
+.links button{
+    text-decoration: none;
+    background-color: transparent;
+    border-color: transparent;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+.links li:hover{
+    padding-left: 15px;
+    background-color: #222222;
+
+}
+.links{
+    float: left;
+    width: 50%;
+}
+/* ==========================================end footer2================================ */
+
+.footer-3 h2{
+font-size: 24px;
+padding: 10px 0px;
+}
+.footer-3 li{
+    list-style: none;
+    font-size: 17px;
+    padding: 10px 0px;
+}
+.footer-3 .fa-solid{
+    color: #CE1212;
+    font-size: 24px;
+    padding-right:5px ;
+    
+    
+}
+
+/* =========================================@media screen =============================== */
+      
+
